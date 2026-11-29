@@ -1,5 +1,9 @@
 # ABAP Model Context Protocol Server SDK v2 (`mcp2`)
 
+# Archived
+With the [discontinuation of the ABAP Cloud Developer Trial](https://community.sap.com/t5/technology-blog-posts-by-sap/discontinuation-of-the-abap-cloud-developer-trial/ba-p/14517552) this project can no longer be maintained by me as this was purely private topic. Feel free to get in touch if you want to take it over.
+
+
 A stateless, rewrite of the ABAP [Model Context Protocol](https://modelcontextprotocol.io/)
 server SDK, targeting the upcoming **`2026-07-28`** protocol generation while staying downward
 compatible with the legacy era (`2025-03-26` … `2025-11-25`).
